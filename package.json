@@ -1,0 +1,30 @@
+{
+  "name": "silk-road-kitchen",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "web": "expo start --web",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "~58.1.4",
+    "expo-router": "~58.1.1",
+    "expo-linking": "~58.0.17",
+    "expo-constants": "~58.0.16",
+    "expo-status-bar": "~58.0.6",
+    "expo-font": "~58.0.12",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-web": "~0.21.4",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "@react-native-async-storage/async-storage": "2.2.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "@types/react": "^19.2.0"
+  }
+}
