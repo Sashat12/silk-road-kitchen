@@ -5,8 +5,8 @@
 - [x] Show name, food photo, daily hours and two actions
 
 ## Phase 2 — Menu
-- [ ] Define four photographed dishes in UZS
-- [ ] Group dishes and open details with prep time and ingredients
+- [x] Define four photographed dishes in UZS
+- [x] Group dishes and open details with prep time and ingredients
 
 ## Phase 3 — Book a table
 - [ ] Offer 14 days and hourly Tashkent slots for 1–6 people
