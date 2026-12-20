@@ -13,9 +13,9 @@
 - [x] Check capacity and suggest alternatives, collect name and phone
 
 ## Phase 4 — Pre-order
-- [ ] Allow optional quantities until two hours before arrival
-- [ ] Recheck availability and store a booking with local kitchen ticket
-- [ ] Show a reference and summary
+- [x] Allow optional quantities until two hours before arrival
+- [x] Recheck availability and store a booking with local kitchen ticket
+- [x] Show a reference and summary
 
 ## Phase 5 — My Bookings
 - [ ] Load saved references, dishes and totals
