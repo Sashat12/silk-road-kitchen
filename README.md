@@ -35,6 +35,6 @@ This is an offline classroom demo. Slots last an hour. Three sample tables seat 
 ## Design and checks
 [Wireframes](docs/wireframes) · [UML](docs/uml) · [Feature specs](specs) · [Screenshots](docs/screenshots)
 
-The diagrams are digital references for the handwritten exercises. Web checks in Edge covered navigation, an unavailable slot, invalid contact details, totals, confirmation, reload and cancellation. The service checks cover the two-hour boundary, competing reservations, kitchen timing and cancellation. Physical devices have not been tested.
+The wireframes and user flow are photographs of hand-drawn sketches. The UML diagrams are digital references. Web checks in Edge covered navigation, an unavailable slot, invalid contact details, totals, confirmation, reload and cancellation. The service checks cover the two-hour boundary, competing reservations, kitchen timing and cancellation. Physical devices have not been tested.
 
 ![Pre-order](docs/screenshots/Pre-order.png)
