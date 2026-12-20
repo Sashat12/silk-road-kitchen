@@ -18,5 +18,5 @@
 - [x] Show a reference and summary
 
 ## Phase 5 — My Bookings
-- [ ] Load saved references, dishes and totals
-- [ ] Confirm cancellation and release table
+- [x] Load saved references, dishes and totals
+- [x] Confirm cancellation and release table
