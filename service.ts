@@ -50,3 +50,9 @@ export function kitchenTickets(all:Booking[]){
  dishes:b.preOrder.items.map(x=>({name:x.item.name,quantity:x.quantity}))
  }]:[])
 }
+export async function cancel(number:string){
+ const all=await loadBookings()
+ const next=all.map(b=>b.number===number?{...b,status:'cancelled' as const}:b)
+ await AsyncStorage.setItem(key,JSON.stringify(next))
+ return next
+}

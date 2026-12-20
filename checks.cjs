@@ -24,6 +24,10 @@ async function test(){
  assert.equal(second.table.number,3)
  assert.equal(second.preOrder,undefined)
  assert(!api.findFreeTable(slot,await api.loadBookings()))
+ const after=await api.cancel(b.number)
+ assert.equal(api.findFreeTable(slot,after).number,2)
+ assert.equal(api.kitchenTickets(after).length,0)
  console.log('Booking checks passed')
 }
 test()
+
