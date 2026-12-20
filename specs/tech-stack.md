@@ -1,22 +1,7 @@
-# Tech Stack
-
-| Layer | Choice | Why |
-|---|---|---|
-| Language | TypeScript | Types catch mistakes early, and the agent writes better code with them |
-| Framework | React Native with **Expo** | One codebase for Android and iPhone (Aziza's requirement) |
-| Navigation | Expo Router (file-based, tabs) | Comes with the default Expo template |
-| Data | Mock data in TypeScript files, no server yet | TODO: where do menu items and tables come from? |
-| Saving bookings | TODO: decide (for example, AsyncStorage on the phone) | TODO |
-| Styling | React Native `StyleSheet` | TODO: brand colours, font size for Aziza's parents |
-
-## Data model
-The data model follows the class diagram in `docs/uml/`. TODO: list the main
-types (classes) and their fields.
-
-## Running the app
-- `npx expo start`, then scan the QR code with the Expo Go app,
-  or press `w` to open the app in a web browser.
-
-## What we are not using
-- No backend server or database in the first version
-- TODO
+# Technical choices
+Expo and React Native with TypeScript support Android, iOS and web. Expo Router file routes share a bottom tab bar. StyleSheet uses ivory, deep teal and terracotta. Primary controls use 18 px text and at least 56 px height.
+Local TypeScript data supplies four dishes and three tables. AsyncStorage keeps demo bookings on one device without a server. Use fictional contact details. No cloud sync or payment SDK.
+## Model (docs/uml)
+Customer(name, phone) owns Booking(number, customer, date, time, guests, table, status, optional preOrder). Table(number, seats) is checked per hour. Status moves from requested to confirmed to cancelled. PreOrder owns positive OrderItems(item, quantity). MenuItem(name, category, priceUZS, prepMinutes, photo, description) provides unit data. Functions compute subtotals, total and kitchen start assuming parallel cooking. A confirmed order doubles as a local kitchen ticket.
+## Run
+npm ci then npx expo start. Scan with a compatible Expo Go or press w. Run npx tsc --noEmit for types.
