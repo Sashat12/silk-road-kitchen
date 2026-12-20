@@ -1,8 +1,8 @@
 # Roadmap
 
 ## Phase 1 — Home
-- [ ] Build Expo shell and three tabs
-- [ ] Show name, food photo, daily hours and two actions
+- [x] Build Expo shell and three tabs
+- [x] Show name, food photo, daily hours and two actions
 
 ## Phase 2 — Menu
 - [ ] Define four photographed dishes in UZS
