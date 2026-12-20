@@ -9,8 +9,8 @@
 - [x] Group dishes and open details with prep time and ingredients
 
 ## Phase 3 — Book a table
-- [ ] Offer 14 days and hourly Tashkent slots for 1–6 people
-- [ ] Check capacity and suggest alternatives, collect name and phone
+- [x] Offer 14 days and hourly Tashkent slots for 1–6 people
+- [x] Check capacity and suggest alternatives, collect name and phone
 
 ## Phase 4 — Pre-order
 - [ ] Allow optional quantities until two hours before arrival
